@@ -1,0 +1,25 @@
+coursequest
+Copyright (c) 2026 AFG521 and contributors
+
+This product includes software developed by the FireKB project
+(https://github.com/alts1450/FireKB), licensed under the MIT License.
+Copyright (c) FireKB authors.
+
+Third-party components and their licenses are listed below.
+
+--------------------------------------------------------------------
+FireKB (upstream base)
+License: MIT
+https://github.com/alts1450/FireKB
+
+--------------------------------------------------------------------
+KaTeX (math rendering assets, if retained from upstream)
+License: MIT
+https://katex.org
+
+--------------------------------------------------------------------
+NOTE: PyMuPDF is AGPL-3.0 and is intentionally NOT included in this
+project. Do not add it without a separate license review.
+
+--------------------------------------------------------------------
+Full MIT License text is provided in the LICENSE file of this repository.
